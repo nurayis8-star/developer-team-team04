@@ -2,5 +2,5 @@
 
 | Ad Soyad | GitHub username | Rol |
 |---|---|---|
-| [nergiz-asgarova] | [esgerovanergiz1903-source] | Team Lead |
-| [nuray-ismayilova] | [nurayis9-star] | Developer |
+| Nergiz Asgarova | esgerovanergiz1903-source | Team Lead |
+| Nuray Ismayilova | nurayis8-star | Developer |
